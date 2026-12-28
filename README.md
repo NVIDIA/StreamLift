@@ -38,6 +38,7 @@ The SDK does not include video encoding and decoding capabilities; instead, it r
 
 # Getting Started
 The host application must have a server and client component. The server component is based on CUDA. The client component may choose between CUDA or D3D11 APIs.
+The headers are in `include/`, the libraries in `libs/<os>/<arch>/<Debug|Release>/`: `libs/windows/x86-64`, `libs/linux/x86-64` and `libs/linux/aarch64`.
 * Server (CUDA only):
   * Include: `streamlift_server.h"`
   * Link:
