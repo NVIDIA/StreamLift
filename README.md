@@ -18,27 +18,27 @@ The SDK does not include video encoding and decoding capabilities; instead, it r
 
 # Requirements
 - Server API:
-  - OS: Windows or Linux 64bit
-  - GPU: Nvidia Turing+ GPU
+  - OS: Windows or Linux 64bit (glibc 2.34+)
+  - GPU: Nvidia Ampere+ GPU
     - Optional: NvEnc (H.264/265) capable GPU
   - Arch: x86_64 or Aarch64
-  - API: CUDA 12.1+ 
+  - API: CUDA 13.0+ (driver R580+)
 - Client D3D11 API:
   - OS: Windows 64bit
   - GPU: Any D3D11 Capable GPU
     - Optional: Video decode (H.264/265) capability 
-  - Arch: x86_64
+  - Arch: x86_64 or Aarch64
   - API: DirectX11 (SM 5.0+)
 - Client CUDA API:
-  - OS/Arch: Windows or Linux 64bit
-  - GPU: Nvidia Turing+ GPU
+  - OS/Arch: Windows or Linux 64bit (glibc 2.34+)
+  - GPU: Nvidia Ampere+ GPU
     - Optional: NvDec (H.264/265) capable GPU 
   - Arch: x86_64 or Aarch64
-  - API: CUDA 12.1+
+  - API: CUDA 13.0+ (driver R580+)
 
 # Getting Started
 The host application must have a server and client component. The server component is based on CUDA. The client component may choose between CUDA or D3D11 APIs.
-The headers are in `include/`, the libraries in `libs/<os>/<arch>/<Debug|Release>/`: `libs/windows/x86-64`, `libs/linux/x86-64` and `libs/linux/aarch64`.
+The headers are in `include/`, the libraries in `libs/<os>/<arch>/<Debug|Release>/`: `libs/windows/x86-64`, `libs/windows/aarch64`, `libs/linux/x86-64` and `libs/linux/aarch64`.
 * Server (CUDA only):
   * Include: `streamlift_server.h"`
   * Link:
